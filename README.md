@@ -1,4 +1,4 @@
-### **Capstone 2: EmporiUm Sales Analysis**
+**Capstone 2: EmporiUm Sales Analysis**
 
 Project Overview
 
@@ -6,14 +6,14 @@ This project focuses on reading, cleaning, and analyzing sample sales data for E
 
 The goal of this project is to use Python and data analysis skills to explore sales performance and provide useful insights for the marketing team.
 
-###### **Sales Territories**
+**Sales Territories**
 
 The two sales territories assigned to this project are:
 
 * Maine
 * New Jersey
 
-###### **Tools and Skills**
+**Tools and Skills**
 
 * Python
 * Jupyter Notebook
@@ -22,7 +22,7 @@ The two sales territories assigned to this project are:
 * Data cleaning analysis
 * Data visualization
 
-###### **Project Objectives**
+**Project Objectives**
 
 * Import and inspect the provided datasets
 * Clean and prepare the data for analysis
@@ -30,11 +30,11 @@ The two sales territories assigned to this project are:
 * Create visualizations to compare sales results
 * Identify useful insights for the marketing team
 
-###### **Project Files**
+**Project Files**
 
 The repository includes a Jupyter Notebook containing the data preparation, analysis, and visualizations for this project.
 
-###### **Project Demonstration**
+**Project Demonstration**
 
 Video Presentation: \[Insert link to 10-minute project recording here]
 
